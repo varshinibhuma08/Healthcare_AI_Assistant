@@ -1,11 +1,8 @@
+
 streamlit
 pandas
 numpy
-scikit-learn
-sentence-transformers
-faiss-cpu
 pypdf
-python-dotenv
-transformers
-torch
+reportlab
 matplotlib
+python-dotenv
