@@ -1,0 +1,61 @@
+
+/* Healthcare AI Assistant - Advanced Theme */
+
+.stApp {
+    background-color: #f0f6fc !important;
+}
+
+/* Main page background */
+[data-testid="stAppViewContainer"] {
+    background-color: #f0f6fc !important;
+}
+
+[data-testid="stMain"] {
+    background-color: #f0f6fc !important;
+}
+
+/* Sidebar background */
+section[data-testid="stSidebar"] {
+    background-color: #102b46 !important;
+}
+
+section[data-testid="stSidebar"] > div {
+    background-color: #102b46 !important;
+}
+
+/* Sidebar text */
+section[data-testid="stSidebar"] * {
+    color: #ffffff !important;
+}
+
+/* Dashboard headings */
+h1, h2, h3 {
+    color: #123b5d !important;
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background-color: #ffffff !important;
+    padding: 20px !important;
+    border-radius: 14px !important;
+    border: 1px solid #dce7f2 !important;
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: #087f8c !important;
+    color: white !important;
+    border-radius: 9px !important;
+    border: none !important;
+}
+
+/* Input boxes */
+.stTextInput input {
+    background-color: #ffffff !important;
+    border-radius: 9px !important;
+}
+
+/* Information boxes */
+[data-testid="stAlert"] {
+    border-radius: 12px !important;
+}
